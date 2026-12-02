@@ -1,166 +1,128 @@
 {
-  "last_run": "2026-12-02",
-  "data_hash": "5050839487d76120ef081b4921d040682529b748b4e967858dbc2cdfc67605af",
-  "updated_candidates": 87,
-  "new_articles": 177,
+  "last_run": "2026-12-03",
+  "data_hash": "dba890e434ba3975d664e5695289a98f402513d6fcaee73537b9d256dabc1b5d",
+  "updated_candidates": 82,
+  "new_articles": 137,
   "last_new_links": [
-    "http://www.4th.kr/news/articleView.html?idxno=2123129",
-    "http://www.beyondpost.co.kr/view.php?ud=2026120118182234684c878f8fa1_30",
-    "http://www.breaknews.com/1253383",
-    "http://www.cctimes.kr/news/articleView.html?idxno=940098",
-    "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=924103",
-    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498944",
-    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499290",
-    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499479",
-    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499483",
-    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499485",
-    "http://www.gnmaeil.com/news/articleView.html?idxno=599860",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=889136",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=889189",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=889281",
-    "http://www.hansbiz.co.kr/news/articleView.html?idxno=889286",
-    "http://www.inews24.com/view/2032525",
-    "http://www.inews24.com/view/2032589",
-    "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261202.22001000320",
-    "http://www.mediagunpo.co.kr/22183",
-    "http://www.metroseoul.co.kr/article/20261130500688",
-    "http://www.mygoyang.com/news/articleView.html?idxno=91487",
-    "http://www.mygoyang.com/news/articleView.html?idxno=91488",
-    "http://www.mygoyang.com/news/articleView.html?idxno=91493",
-    "http://www.newstown.co.kr/news/articleView.html?idxno=724150",
-    "http://www.srtimes.kr/news/articleView.html?idxno=219146",
-    "http://www.weeklytoday.com/news/articleView.html?idxno=804167",
-    "http://www.weeklytoday.com/news/articleView.html?idxno=804179",
-    "http://www.yonhapnewstv.co.kr/news/MYH20261201162212QLr",
-    "https://news-s.kr/view.html?id=L261201190942ea67",
-    "https://news.cpbc.co.kr/article/1177398?division=NAVER",
-    "https://news.jtbc.co.kr/article/NB12330736?influxDiv=NAVER",
-    "https://news.jtbc.co.kr/article/NB12330811?influxDiv=NAVER",
-    "https://news.skbroadband.com/news/articleView.html?idxno=244624",
-    "https://sjbnews.com/news/news.php?number=894089",
-    "https://sports.donga.com/region/article/all/20261201/135120856/1",
-    "https://www.agrinet.co.kr/news/articleView.html?idxno=409319",
-    "https://www.ajunews.com/view/20261201224036413",
-    "https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=69195",
-    "https://www.asiatime.co.kr/article/20261201500132",
-    "https://www.asiatime.co.kr/article/20261201500147",
-    "https://www.betanews.net/article/view/beta202612010124",
-    "https://www.cctoday.co.kr/news/articleView.html?idxno=2241299",
-    "https://www.discoverynews.kr/news/articleView.html?idxno=1108354",
-    "https://www.discoverynews.kr/news/articleView.html?idxno=1108355",
-    "https://www.ekn.kr/web/view.php?key=20261201022337399",
-    "https://www.etnews.com/20261201000073",
-    "https://www.fnnews.com/news/202612011910348919",
-    "https://www.g-enews.com/view.php?ud=2026113017190090358fbfc802b3_1",
-    "https://www.g-enews.com/view.php?ud=2026120109123124078fbfc802b3_1",
-    "https://www.getnews.co.kr/news/articleView.html?idxno=888954",
-    "https://www.globalepic.co.kr/view.php?ud=2026113017032673445f69d33b22_29",
-    "https://www.globalepic.co.kr/view.php?ud=2026113017160857765f69d33b22_29",
-    "https://www.globalepic.co.kr/view.php?ud=2026120115272576435f69d33b22_29",
-    "https://www.globalepic.co.kr/view.php?ud=2026120115315988125f69d33b22_29",
-    "https://www.globalepic.co.kr/view.php?ud=2026120116395254925f69d33b22_29",
-    "https://www.greened.kr/news/articleView.html?idxno=356022",
-    "https://www.gukjenews.com/news/articleView.html?idxno=3768593",
-    "https://www.gukjenews.com/news/articleView.html?idxno=3768819",
-    "https://www.gukjenews.com/news/articleView.html?idxno=3768926",
-    "https://www.gukjenews.com/news/articleView.html?idxno=3769005",
-    "https://www.gukjenews.com/news/articleView.html?idxno=3769144",
-    "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562500",
-    "https://www.idaegu.com/news/articleView.html?idxno=667436",
-    "https://www.incheonilbo.com/news/articleView.html?idxno=1338196",
-    "https://www.incheonilbo.com/news/articleView.html?idxno=1338280",
-    "https://www.incheonilbo.com/news/articleView.html?idxno=1338287",
-    "https://www.incheonilbo.com/news/articleView.html?idxno=1338322",
-    "https://www.incheonilbo.com/news/articleView.html?idxno=1338336",
-    "https://www.incheontoday.com/news/articleView.html?idxno=327178",
-    "https://www.jasm.co.kr/news/view/327062/?sc=Naver",
-    "https://www.joongangenews.com/news/articleView.html?idxno=567763",
-    "https://www.joongangenews.com/news/articleView.html?idxno=567997",
-    "https://www.joongboo.com/news/articleView.html?idxno=363744013",
-    "https://www.joongboo.com/news/articleView.html?idxno=363744029",
-    "https://www.joongboo.com/news/articleView.html?idxno=363744148",
-    "https://www.joongdo.co.kr/web/view.php?key=20261201010000308",
-    "https://www.kado.net/news/articleView.html?idxno=2088436",
-    "https://www.kado.net/news/articleView.html?idxno=2088505",
-    "https://www.kado.net/news/articleView.html?idxno=2088604",
-    "https://www.kgnews.co.kr/news/article.html?no=921678",
-    "https://www.kgnews.co.kr/news/article.html?no=921813",
-    "https://www.kgnews.co.kr/news/article.html?no=921898",
-    "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042657",
-    "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042804",
-    "https://www.kmaeil.com/news/articleView.html?idxno=660385",
-    "https://www.kmaeil.com/news/articleView.html?idxno=660423",
-    "https://www.kmaeil.com/news/articleView.html?idxno=660511",
-    "https://www.kmaeil.com/news/articleView.html?idxno=660530",
-    "https://www.kmaeil.com/news/articleView.html?idxno=660572",
-    "https://www.kmaeil.com/news/articleView.html?idxno=660574",
-    "https://www.kmaeil.com/news/articleView.html?idxno=660575",
-    "https://www.kmaeil.com/news/articleView.html?idxno=660576",
-    "https://www.kmaeil.com/news/articleView.html?idxno=660578",
-    "https://www.kmaeil.com/news/articleView.html?idxno=660580",
-    "https://www.kmaeil.com/news/articleView.html?idxno=660581",
-    "https://www.kmaeil.com/news/articleView.html?idxno=660582",
-    "https://www.kmaeil.com/news/articleView.html?idxno=660589",
-    "https://www.kmaeil.com/news/articleView.html?idxno=660591",
-    "https://www.kmaeil.com/news/articleView.html?idxno=660594",
-    "https://www.kmaeil.com/news/articleView.html?idxno=660595",
-    "https://www.kwnews.co.kr/article/20261201501457",
-    "https://www.kyeonggi.com/article/20261201580311",
-    "https://www.kyeonggi.com/article/20261201580456",
-    "https://www.kyeongin.com/article/1775711",
-    "https://www.lawissue.co.kr/view.php?ud=202612011137295301d94aa4ada6_12",
-    "https://www.lawissue.co.kr/view.php?ud=202612011138527512d94aa4ada6_12",
-    "https://www.lawleader.co.kr/news/articleView.html?idxno=20541",
-    "https://www.m-economynews.com/news/article.html?no=73827",
-    "https://www.m-economynews.com/news/article.html?no=73830",
-    "https://www.m-economynews.com/news/article.html?no=73837",
-    "https://www.m-i.kr/news/articleView.html?idxno=2025241",
-    "https://www.m-i.kr/news/articleView.html?idxno=2025762",
-    "https://www.mk.co.kr/article/12222654",
-    "https://www.mk.co.kr/article/12223095",
-    "https://www.natv.go.kr/natv/news/newsView.do?newsId=514697",
-    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084967",
-    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085007",
-    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085051",
-    "https://www.newspim.com/news/view/20261201000529",
-    "https://www.newstnt.com/news/articleView.html?idxno=731264",
-    "https://www.newstnt.com/news/articleView.html?idxno=731577",
-    "https://www.nocutnews.co.kr/news/6614331?utm_source=naver&utm_medium=article&utm_campaign=20261201053022",
-    "https://www.nspna.com/news/?mode=view&newsid=838257",
-    "https://www.nspna.com/news/?mode=view&newsid=838481",
-    "https://www.nspna.com/news/?mode=view&newsid=838601",
-    "https://www.nspna.com/news/?mode=view&newsid=838611",
-    "https://www.nspna.com/news/?mode=view&newsid=838655",
-    "https://www.obsnews.co.kr/news/articleView.html?idxno=1545631",
-    "https://www.obsnews.co.kr/news/articleView.html?idxno=1545632",
-    "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289955&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-    "https://www.onews.tv/news/articleView.html?idxno=292943",
-    "https://www.onews.tv/news/articleView.html?idxno=293000",
-    "https://www.pointdaily.co.kr/news/articleView.html?idxno=328170",
-    "https://www.pointdaily.co.kr/news/articleView.html?idxno=328173",
-    "https://www.pointdaily.co.kr/news/articleView.html?idxno=328272",
-    "https://www.sentv.co.kr/article/view/sentv202611300062",
-    "https://www.sentv.co.kr/article/view/sentv202612010199",
-    "https://www.sentv.co.kr/article/view/sentv202612010259",
-    "https://www.sentv.co.kr/article/view/sentv202612010278",
-    "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/11/30/20261130500306?wlog_tag3=naver",
-    "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/01/20261201500026?wlog_tag3=naver",
-    "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/01/20261201500030?wlog_tag3=naver",
-    "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/01/20261201500267?wlog_tag3=naver",
-    "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/01/20261201500269?wlog_tag3=naver",
-    "https://www.siminsori.com/news/articleView.html?idxno=402643",
-    "https://www.sportsseoul.com/news/read/1653588?ref=naver",
-    "https://www.ulsanpress.net/news/articleView.html?idxno=588027",
-    "https://www.welfarenews.net/news/articleView.html?idxno=213199",
-    "https://www.womennews.co.kr/news/articleView.html?idxno=285149",
-    "https://www.ytn.co.kr/_ln/0101_202612011635276791",
-    "https://www.ytn.co.kr/_ln/0134_202612011715388233"
+    "http://www.breaknews.com/1255869",
+    "http://www.cctimes.kr/news/articleView.html?idxno=940336",
+    "http://www.consumernews.co.kr/news/articleView.html?idxno=769609",
+    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499676",
+    "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499921",
+    "http://www.newstomato.com/ReadNews.aspx?no=1322762&inflow=N",
+    "http://www.newstown.co.kr/news/articleView.html?idxno=724298",
+    "http://www.srtimes.kr/news/articleView.html?idxno=219233",
+    "http://www.worktoday.co.kr/news/articleView.html?idxno=93063",
+    "http://www.yonhapnewstv.co.kr/news/MYH20261202210026pEp",
+    "https://daily.hankooki.com/news/articleView.html?idxno=1431445",
+    "https://news.cpbc.co.kr/article/1177442?division=NAVER",
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728460&ref=A",
+    "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728700&ref=A",
+    "https://news.knn.co.kr/news/article/195232",
+    "https://news.skbroadband.com/news/articleView.html?idxno=244601",
+    "https://news.skbroadband.com/news/articleView.html?idxno=244602",
+    "https://news.skbroadband.com/news/articleView.html?idxno=244603",
+    "https://news.skbroadband.com/news/articleView.html?idxno=244805",
+    "https://news.skbroadband.com/news/articleView.html?idxno=244921",
+    "https://sjbnews.com/news/news.php?number=894301",
+    "https://www.ajunews.com/view/20261202174414337",
+    "https://www.asiatime.co.kr/article/20261202500168",
+    "https://www.ccdailynews.com/news/articleView.html?idxno=2454492",
+    "https://www.ccreview.co.kr/news/articleView.html?idxno=364208",
+    "https://www.discoverynews.kr/news/articleView.html?idxno=1108478",
+    "https://www.discoverynews.kr/news/articleView.html?idxno=1108611",
+    "https://www.discoverynews.kr/news/articleView.html?idxno=1108612",
+    "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612020939587860588",
+    "https://www.donga.com/news/Society/article/all/20261202/135132559/1",
+    "https://www.ekn.kr/web/view.php?key=20261202026357985",
+    "https://www.ekn.kr/web/view.php?key=20261202027007475",
+    "https://www.ekn.kr/web/view.php?key=20261203025088061",
+    "https://www.etnews.com/20261202000507",
+    "https://www.etnews.com/20261202000509",
+    "https://www.etnews.com/20261202000514",
+    "https://www.etoday.co.kr/news/view/2656008",
+    "https://www.etoday.co.kr/news/view/2656020",
+    "https://www.etoday.co.kr/news/view/2656027",
+    "https://www.gamevu.co.kr/news/articleView.html?idxno=62768",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3769650",
+    "https://www.gukjenews.com/news/articleView.html?idxno=3770269",
+    "https://www.hankyung.com/article/202612025552h",
+    "https://www.ibabynews.com/news/articleView.html?idxno=157508",
+    "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562704",
+    "https://www.idomin.com/news/articleView.html?idxno=2021179",
+    "https://www.incheonilbo.com/news/articleView.html?idxno=1338396",
+    "https://www.incheonilbo.com/news/articleView.html?idxno=1338397",
+    "https://www.incheonilbo.com/news/articleView.html?idxno=1338398",
+    "https://www.incheonilbo.com/news/articleView.html?idxno=1338401",
+    "https://www.incheonilbo.com/news/articleView.html?idxno=1338410",
+    "https://www.incheonilbo.com/news/articleView.html?idxno=1338417",
+    "https://www.incheonilbo.com/news/articleView.html?idxno=1338418",
+    "https://www.jasm.co.kr/news/view/327157/?sc=Naver",
+    "https://www.joongangenews.com/news/articleView.html?idxno=568160",
+    "https://www.joongboo.com/news/articleView.html?idxno=363744249",
+    "https://www.joongboo.com/news/articleView.html?idxno=363744287",
+    "https://www.joongdo.co.kr/web/view.php?key=20261202010000771",
+    "https://www.joongdo.co.kr/web/view.php?key=20261202010000778",
+    "https://www.kado.net/news/articleView.html?idxno=2088855",
+    "https://www.kado.net/news/articleView.html?idxno=2088922",
+    "https://www.kgnews.co.kr/news/article.html?no=922122",
+    "https://www.kmaeil.com/news/articleView.html?idxno=660615",
+    "https://www.kmaeil.com/news/articleView.html?idxno=660616",
+    "https://www.kmaeil.com/news/articleView.html?idxno=660617",
+    "https://www.kmaeil.com/news/articleView.html?idxno=660620",
+    "https://www.kmaeil.com/news/articleView.html?idxno=660625",
+    "https://www.kmaeil.com/news/articleView.html?idxno=660626",
+    "https://www.kmaeil.com/news/articleView.html?idxno=660628",
+    "https://www.kmaeil.com/news/articleView.html?idxno=660630",
+    "https://www.kmaeil.com/news/articleView.html?idxno=660631",
+    "https://www.kmaeil.com/news/articleView.html?idxno=660664",
+    "https://www.kmaeil.com/news/articleView.html?idxno=660665",
+    "https://www.kmaeil.com/news/articleView.html?idxno=660674",
+    "https://www.kmaeil.com/news/articleView.html?idxno=660677",
+    "https://www.kmaeil.com/news/articleView.html?idxno=660773",
+    "https://www.kmaeil.com/news/articleView.html?idxno=660774",
+    "https://www.kmaeil.com/news/articleView.html?idxno=660775",
+    "https://www.knnews.co.kr/news/articleView.php?idxno=1556455",
+    "https://www.kyeonggi.com/article/20261202580412",
+    "https://www.kyeonggi.com/article/20261202580437",
+    "https://www.lawissue.co.kr/view.php?ud=202612021404383561d94aa4ada6_12",
+    "https://www.lawissue.co.kr/view.php?ud=202612021405367702d94aa4ada6_12",
+    "https://www.m-i.kr/news/articleView.html?idxno=2025888",
+    "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085239",
+    "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722484",
+    "https://www.newsis.com/view/NISX20261202_0003892705",
+    "https://www.newsis.com/view/NISX20261202_0003893093",
+    "https://www.newspim.com/news/view/20261202000737",
+    "https://www.newstnt.com/news/articleView.html?idxno=731750",
+    "https://www.newstnt.com/news/articleView.html?idxno=731790",
+    "https://www.newstnt.com/news/articleView.html?idxno=732005",
+    "https://www.newsworker.co.kr/news/articleView.html?idxno=517524",
+    "https://www.newsworks.co.kr/news/articleView.html?idxno=905311",
+    "https://www.obsnews.co.kr/news/articleView.html?idxno=1545720",
+    "https://www.obsnews.co.kr/news/articleView.html?idxno=1545774",
+    "https://www.pennmike.com/news/articleView.html?idxno=133361",
+    "https://www.pointdaily.co.kr/news/articleView.html?idxno=328459",
+    "https://www.pointdaily.co.kr/news/articleView.html?idxno=328461",
+    "https://www.polinews.co.kr/news/articleView.html?idxno=749827",
+    "https://www.safetynews.co.kr/news/articleView.html?idxno=251923",
+    "https://www.sentv.co.kr/article/view/sentv202612020123",
+    "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/02/20261202500062?wlog_tag3=naver",
+    "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/02/20261202500063?wlog_tag3=naver",
+    "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/02/20261202500208?wlog_tag3=naver",
+    "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/02/20261202500221?wlog_tag3=naver",
+    "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/02/20261202500249?wlog_tag3=naver",
+    "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090491",
+    "https://www.sidae.com/article/2026120216191859249",
+    "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160286832128842",
+    "https://www.siminsori.com/news/articleView.html?idxno=402669",
+    "https://www.viva100.com/article/20261202500719",
+    "https://www.ytn.co.kr/_ln/0103_202612021251584330"
   ],
   "seen": {
     "최상규|수원시 제1선거구": [
+      "https://www.kmaeil.com/news/articleView.html?idxno=660773",
       "https://www.m-economynews.com/news/article.html?no=73827",
-      "https://www.pointdaily.co.kr/news/articleView.html?idxno=328173",
-      "https://www.kmaeil.com/news/articleView.html?idxno=660289"
+      "https://www.pointdaily.co.kr/news/articleView.html?idxno=328173"
     ],
     "박옥분|수원시 제2선거구": [
       "https://www.nspna.com/news/?mode=view&newsid=837183",
@@ -175,19 +137,19 @@
     "장한별|수원시 제4선거구": [],
     "황수영|수원시 제5선거구": [],
     "최찬민|수원시 제6선거구": [
+      "https://www.ytn.co.kr/_ln/0103_202612021251584330",
       "https://www.joongboo.com/news/articleView.html?idxno=363743219",
-      "https://www.obsnews.co.kr/news/articleView.html?idxno=1544538",
-      "https://www.nspna.com/news/?mode=view&newsid=837228"
+      "https://www.obsnews.co.kr/news/articleView.html?idxno=1544538"
     ],
     "최종현|수원시 제7선거구": [
-      "https://www.kmaeil.com/news/articleView.html?idxno=660572",
-      "https://www.kwnews.co.kr/article/20261201501457",
-      "https://www.joongdo.co.kr/web/view.php?key=20261201010000308"
+      "https://www.kado.net/news/articleView.html?idxno=2088855",
+      "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085239",
+      "https://www.safetynews.co.kr/news/articleView.html?idxno=251923"
     ],
     "채명기|수원시 제8선거구": [
+      "https://www.pointdaily.co.kr/news/articleView.html?idxno=328461",
       "https://www.m-i.kr/news/articleView.html?idxno=2023483",
-      "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084248",
-      "https://www.incheonilbo.com/news/articleView.html?idxno=1337817"
+      "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084248"
     ],
     "이오수|수원시 제9선거구": [
       "https://www.lawissue.co.kr/view.php?ud=202611271442317192d94aa4ada6_12",
@@ -200,14 +162,14 @@
       "https://www.nspna.com/news/?mode=view&newsid=837662"
     ],
     "장정희|수원시 제11선거구": [
+      "https://www.joongangenews.com/news/articleView.html?idxno=568160",
       "https://www.cnbizm.com/news/articleView.html?idxno=323007",
-      "https://www.hg-times.com/news/articleView.html?idxno=307414",
-      "https://www.jeonmae.co.kr/news/articleView.html?idxno=1316559"
+      "https://www.hg-times.com/news/articleView.html?idxno=307414"
     ],
     "이병숙|수원시 제12선거구": [
       "https://www.kmaeil.com/news/articleView.html?idxno=660171",
-      "https://www.joongangenews.com/news/articleView.html?idxno=567763",
-      "https://www.kmaeil.com/news/articleView.html?idxno=660423"
+      "https://www.etoday.co.kr/news/view/2656027",
+      "https://www.joongangenews.com/news/articleView.html?idxno=567763"
     ],
     "임유진|고양시 제1선거구": [
       "http://www.4th.kr/news/articleView.html?idxno=2123129",
@@ -216,8 +178,8 @@
     ],
     "변재석|고양시 제2선거구": [
       "https://www.kmaeil.com/news/articleView.html?idxno=659659",
-      "https://www.kmaeil.com/news/articleView.html?idxno=658418",
-      "http://www.mygoyang.com/news/articleView.html?idxno=91487"
+      "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/02/20261202500249?wlog_tag3=naver",
+      "http://www.consumernews.co.kr/news/articleView.html?idxno=769609"
     ],
     "류기준|고양시 제3선거구": [
       "https://www.joongangenews.com/news/articleView.html?idxno=567763",
@@ -225,6 +187,7 @@
       "https://www.asiatime.co.kr/article/20261130500234"
     ],
     "최규진|고양시 제4선거구": [
+      "https://www.etoday.co.kr/news/view/2656027",
       "https://www.hani.co.kr/arti/area/capital/1289230.html"
     ],
     "정연일|고양시 제5선거구": [
@@ -234,8 +197,8 @@
     ],
     "송규근|고양시 제6선거구": [
       "http://www.inews24.com/view/2032589",
-      "http://www.inews24.com/view/2031023",
-      "http://www.inews24.com/view/2031027"
+      "http://www.inews24.com/view/2031027",
+      "http://www.inews24.com/view/2031023"
     ],
     "김해련|고양시 제7선거구": [
       "https://www.kmaeil.com/news/articleView.html?idxno=660174",
@@ -253,9 +216,9 @@
       "https://www.joongangenews.com/news/articleView.html?idxno=567763"
     ],
     "고은정|고양시 제10선거구": [
-      "https://www.pointdaily.co.kr/news/articleView.html?idxno=328272",
-      "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085007",
-      "http://www.mygoyang.com/news/articleView.html?idxno=91488"
+      "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/02/20261202500249?wlog_tag3=naver",
+      "https://www.kmaeil.com/news/articleView.html?idxno=660775",
+      "https://www.pointdaily.co.kr/news/articleView.html?idxno=328272"
     ],
     "김운남|고양시 제11선거구": [
       "https://sports.donga.com/region/article/all/20261128/135106759/1",
@@ -269,34 +232,36 @@
     ],
     "한영수|용인시 제1선거구": [
       "https://www.kmaeil.com/news/articleView.html?idxno=659941",
-      "https://www.joongangenews.com/news/articleView.html?idxno=567763",
-      "https://www.kmaeil.com/news/articleView.html?idxno=660423"
+      "http://www.newstomato.com/ReadNews.aspx?no=1322762&inflow=N",
+      "https://www.joongangenews.com/news/articleView.html?idxno=567763"
     ],
     "김성태|용인시 제2선거구": [
       "https://news.cpbc.co.kr/article/1177398?division=NAVER",
-      "https://www.ytn.co.kr/_ln/0134_202612011715388233",
-      "https://www.ytn.co.kr/_ln/0101_202612011635276791"
+      "https://www.newsis.com/view/NISX20261202_0003893093",
+      "https://news.cpbc.co.kr/article/1177442?division=NAVER"
     ],
     "남종섭|용인시 제3선거구": [
-      "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499479",
-      "https://www.globalepic.co.kr/view.php?ud=2026120115272576435f69d33b22_29",
-      "https://www.betanews.net/article/view/beta202612010124"
+      "https://news.skbroadband.com/news/articleView.html?idxno=244921",
+      "https://www.donga.com/news/Society/article/all/20261202/135132559/1",
+      "https://www.ajunews.com/view/20261202174414337"
     ],
     "전자영|용인시 제4선거구": [
-      "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499483",
-      "https://www.nspna.com/news/?mode=view&newsid=838655",
-      "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/01/20261201500267?wlog_tag3=naver"
+      "https://www.incheonilbo.com/news/articleView.html?idxno=1338418",
+      "https://www.kmaeil.com/news/articleView.html?idxno=660615",
+      "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499483"
     ],
     "채명신|용인시 제5선거구": [
-      "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042657",
-      "https://www.joongangenews.com/news/articleView.html?idxno=566170",
-      "https://www.etoday.co.kr/news/view/2651595"
+      "https://www.etnews.com/20261202000514",
+      "https://www.etoday.co.kr/news/view/2656027",
+      "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042657"
     ],
-    "김선희|용인시 제6선거구": [],
+    "김선희|용인시 제6선거구": [
+      "https://www.idomin.com/news/articleView.html?idxno=2021179"
+    ],
     "김용찬|용인시 제7선거구": [
       "https://www.nspna.com/news/?mode=view&newsid=837817",
-      "https://www.etoday.co.kr/news/view/2654204",
-      "https://www.yna.co.kr/view/AKR20261126163900061?input=1195m"
+      "https://www.jasm.co.kr/news/view/327157/?sc=Naver",
+      "https://www.etoday.co.kr/news/view/2654204"
     ],
     "이건한|용인시 제8선거구": [
       "https://www.etnews.com/20261124000022",
@@ -309,19 +274,19 @@
       "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/11/26/20261126500195?wlog_tag3=naver"
     ],
     "우현욱|용인시 제10선거구": [
+      "https://www.kmaeil.com/news/articleView.html?idxno=660630",
       "https://www.asiatime.co.kr/article/20261105500153",
-      "https://www.m-i.kr/news/articleView.html?idxno=2023483",
-      "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084248"
+      "https://www.m-i.kr/news/articleView.html?idxno=2023483"
     ],
     "엄교섭|용인시 제11선거구": [
+      "https://news.skbroadband.com/news/articleView.html?idxno=244805",
       "https://www.kmaeil.com/news/articleView.html?idxno=660582",
-      "http://www.srtimes.kr/news/articleView.html?idxno=219146",
-      "https://www.betanews.net/article/view/beta202612010124"
+      "http://www.srtimes.kr/news/articleView.html?idxno=219146"
     ],
     "이홍근|화성시 제1선거구": [
       "https://www.kgnews.co.kr/news/article.html?no=921678",
-      "http://www.metroseoul.co.kr/article/20261126500691",
-      "https://www.newsfreezone.co.kr/news/articleView.html?idxno=721576"
+      "https://www.joongboo.com/news/articleView.html?idxno=363744249",
+      "http://www.metroseoul.co.kr/article/20261126500691"
     ],
     "오현정|화성시 제2선거구": [
       "https://www.kmaeil.com/news/articleView.html?idxno=660172",
@@ -329,31 +294,29 @@
       "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160305732703176"
     ],
     "김영훈|화성시 제3선거구": [
-      "https://www.mk.co.kr/article/12223095"
+      "https://www.etoday.co.kr/news/view/2656020",
+      "https://www.newsis.com/view/NISX20261202_0003892705"
     ],
     "신미숙|화성시 제4선거구": [
       "https://www.kmaeil.com/news/articleView.html?idxno=660578",
       "https://www.kmaeil.com/news/articleView.html?idxno=660576",
-      "https://www.asiatime.co.kr/article/20261201500132"
+      "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/02/20261202500249?wlog_tag3=naver"
     ],
     "김태형|화성시 제5선거구": [
-      "https://www.lawleader.co.kr/news/articleView.html?idxno=20541",
-      "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084967",
-      "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=924103"
+      "https://www.knnews.co.kr/news/articleView.php?idxno=1556455",
+      "http://www.breaknews.com/1255869",
+      "https://www.newstnt.com/news/articleView.html?idxno=731750"
     ],
     "김회철|화성시 제6선거구": [
       "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/11/26/20261126500200?wlog_tag3=naver",
       "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/11/25/20261125500061?wlog_tag3=naver",
       "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/11/24/20261124500232?wlog_tag3=naver"
     ],
-    "이진형|화성시 제7선거구": [
-      "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042312",
-      "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042214",
-      "http://www.medisobizanews.com/news/articleView.html?idxno=144892"
-    ],
+    "이진형|화성시 제7선거구": [],
     "김영수|화성시 제8선거구": [
-      "https://www.kado.net/news/articleView.html?idxno=2088604",
-      "https://www.kado.net/news/articleView.html?idxno=2088505"
+      "https://www.kado.net/news/articleView.html?idxno=2088922",
+      "https://www.newstnt.com/news/articleView.html?idxno=732005",
+      "http://www.cctimes.kr/news/articleView.html?idxno=940336"
     ],
     "오진택|화성시 제9선거구": [
       "https://www.nspna.com/news/?mode=view&newsid=838481",
@@ -361,9 +324,9 @@
       "https://www.nspna.com/news/?mode=view&newsid=837608"
     ],
     "문승호|성남시 제1선거구": [
-      "https://www.incheonilbo.com/news/articleView.html?idxno=1337734",
-      "https://www.discoverynews.kr/news/articleView.html?idxno=1107614",
-      "https://www.incheonilbo.com/news/articleView.html?idxno=1337580"
+      "https://www.siminsori.com/news/articleView.html?idxno=402669",
+      "https://www.kgnews.co.kr/news/article.html?no=922122",
+      "https://www.incheonilbo.com/news/articleView.html?idxno=1337734"
     ],
     "최만식|성남시 제2선거구": [
       "https://www.agrinet.co.kr/news/articleView.html?idxno=409215",
@@ -376,9 +339,9 @@
       "https://www.nspna.com/news/?mode=view&newsid=837415"
     ],
     "국중범|성남시 제4선거구": [
+      "https://news.skbroadband.com/news/articleView.html?idxno=244602",
       "https://www.discoverynews.kr/news/articleView.html?idxno=1108038",
-      "http://www.hansbiz.co.kr/news/articleView.html?idxno=887689",
-      "https://www.ibabynews.com/news/articleView.html?idxno=157349"
+      "http://www.hansbiz.co.kr/news/articleView.html?idxno=887689"
     ],
     "방성환|성남시 제5선거구": [
       "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/11/30/20261130500232?wlog_tag3=naver",
@@ -391,14 +354,14 @@
       "https://www.m-economynews.com/news/article.html?no=73489"
     ],
     "정종혁|성남시 제7선거구": [
+      "https://www.ekn.kr/web/view.php?key=20261202027007475",
       "https://www.greened.kr/news/articleView.html?idxno=356022",
-      "https://sports.donga.com/region/article/all/20261201/135120856/1",
-      "https://www.joongboo.com/news/articleView.html?idxno=363744148"
+      "https://sports.donga.com/region/article/all/20261201/135120856/1"
     ],
     "정용한|성남시 제8선거구": [
+      "https://www.etnews.com/20261202000509",
       "https://www.sentv.co.kr/article/view/sentv202612010259",
-      "https://www.discoverynews.kr/news/articleView.html?idxno=1108355",
-      "https://www.g-enews.com/view.php?ud=2026113017190090358fbfc802b3_1"
+      "https://www.discoverynews.kr/news/articleView.html?idxno=1108355"
     ],
     "이선구|부천시 제1선거구": [
       "https://www.kmaeil.com/news/articleView.html?idxno=658139",
@@ -406,12 +369,13 @@
       "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/10/29/20261029500272?wlog_tag3=naver"
     ],
     "박상현|부천시 제2선거구": [
-      "https://www.ulsanpress.net/news/articleView.html?idxno=588027",
-      "http://www.gnmaeil.com/news/articleView.html?idxno=599860",
-      "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0100&key=20261202.22001000320"
+      "http://www.newstown.co.kr/news/articleView.html?idxno=724298",
+      "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160286832128842",
+      "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090491"
     ],
     "이재영|부천시 제3선거구": [
-      "http://www.yonhapnewstv.co.kr/news/MYH20261201162212QLr"
+      "https://www.pennmike.com/news/articleView.html?idxno=133361",
+      "https://www.polinews.co.kr/news/articleView.html?idxno=749827"
     ],
     "명성숙|부천시 제4선거구": [
       "https://www.kyeonggi.com/article/20261125580583",
@@ -419,6 +383,7 @@
       "https://www.kyeonggi.com/article/20261110580352"
     ],
     "최성운|부천시 제5선거구": [
+      "https://www.etoday.co.kr/news/view/2656027",
       "http://www.hansbiz.co.kr/news/articleView.html?idxno=889286"
     ],
     "김동희|부천시 제6선거구": [
@@ -427,55 +392,49 @@
       "https://www.natv.go.kr/natv/news/newsView.do?newsId=514669"
     ],
     "유경현|부천시 제7선거구": [
-      "https://www.obsnews.co.kr/news/articleView.html?idxno=1545632",
-      "https://www.etnews.com/20261130000001",
-      "https://www.m-i.kr/news/articleView.html?idxno=2024560"
+      "https://www.discoverynews.kr/news/articleView.html?idxno=1108611",
+      "https://www.hankyung.com/article/202612025552h",
+      "https://www.obsnews.co.kr/news/articleView.html?idxno=1545632"
     ],
     "박순희|부천시 제8선거구": [
       "https://news.skbroadband.com/news/articleView.html?idxno=244393"
     ],
     "김동규|안산시 제1선거구": [
       "https://www.idaegu.co.kr/news/articleView.html?idxno=566807",
-      "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092501",
-      "https://www.incheontoday.com/news/articleView.html?idxno=327178"
+      "https://news.skbroadband.com/news/articleView.html?idxno=244601",
+      "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/02/20261202500208?wlog_tag3=naver"
     ],
     "김태희|안산시 제2선거구": [
-      "https://www.kyeonggi.com/article/20261201580456",
-      "https://www.kmaeil.com/news/articleView.html?idxno=660511",
-      "https://www.joongangenews.com/news/articleView.html?idxno=567763"
+      "https://news.knn.co.kr/news/article/195232",
+      "https://www.kyeonggi.com/article/20261201580456"
     ],
     "장윤정|안산시 제3선거구": [
       "https://www.nspna.com/news/?mode=view&newsid=838601",
-      "http://www.mygoyang.com/news/articleView.html?idxno=91493",
-      "https://www.asiatime.co.kr/article/20261201500147"
+      "https://www.etoday.co.kr/news/view/2656008",
+      "http://www.mygoyang.com/news/articleView.html?idxno=91493"
     ],
-    "유재수|안산시 제4선거구": [
-      "https://www.joongangenews.com/news/articleView.html?idxno=567763",
-      "https://www.kmaeil.com/news/articleView.html?idxno=660423",
-      "http://www.hansbiz.co.kr/news/articleView.html?idxno=888117"
-    ],
+    "유재수|안산시 제4선거구": [],
     "이은미|안산시 제5선거구": [
+      "https://www.kmaeil.com/news/articleView.html?idxno=660617",
       "https://www.kmaeil.com/news/articleView.html?idxno=660594",
-      "https://news-s.kr/view.html?id=L261201190942ea67"
+      "https://www.etoday.co.kr/news/view/2656027"
     ],
     "박은경|안산시 제6선거구": [
+      "https://www.viva100.com/article/20261202500719",
       "https://www.nspna.com/news/?mode=view&newsid=838611",
-      "https://www.kmaeil.com/news/articleView.html?idxno=660530",
-      "http://www.inews24.com/view/2031177"
+      "https://www.kmaeil.com/news/articleView.html?idxno=660530"
     ],
     "황은화|안산시 제7선거구": [
       "https://gg.newdaily.co.kr/site/data/html/2026/11/13/2026111300275.html",
-      "http://www.bizwnews.com/news/articleView.html?idxno=151406",
+      "https://www.etoday.co.kr/news/view/2656027",
       "https://www.nspna.com/news/?mode=view&newsid=838611"
     ],
     "이철형|안산시 제8선거구": [
+      "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722484",
       "http://www.hansbiz.co.kr/news/articleView.html?idxno=889281",
-      "https://www.discoverynews.kr/news/articleView.html?idxno=1108273",
-      "https://www.newsfreezone.co.kr/news/articleView.html?idxno=721574"
+      "https://www.discoverynews.kr/news/articleView.html?idxno=1108273"
     ],
-    "이건희|남양주시 제1선거구": [
-      "https://www.ajunews.com/view/20261130130158837"
-    ],
+    "이건희|남양주시 제1선거구": [],
     "유병수|남양주시 제2선거구": [
       "https://www.kmaeil.com/news/articleView.html?idxno=659286",
       "https://www.asiatime.co.kr/article/20261118500303",
@@ -488,8 +447,8 @@
     ],
     "이대한|남양주시 제4선거구": [
       "https://www.gukjenews.com/news/articleView.html?idxno=3765773",
-      "https://www.asiatime.co.kr/article/20261201500132",
-      "https://www.kgnews.co.kr/news/article.html?no=921813"
+      "https://www.etoday.co.kr/news/view/2656027",
+      "https://www.joongboo.com/news/articleView.html?idxno=363744287"
     ],
     "김창식|남양주시 제5선거구": [
       "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/11/30/20261130500227?wlog_tag3=naver",
@@ -512,24 +471,24 @@
       "https://www.gukjenews.com/news/articleView.html?idxno=3752640"
     ],
     "김성수|안양시 제1선거구": [
-      "http://www.cctimes.kr/news/articleView.html?idxno=940098",
-      "https://www.cctoday.co.kr/news/articleView.html?idxno=2241299",
-      "https://sjbnews.com/news/news.php?number=894089"
+      "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728700&ref=A",
+      "http://www.yonhapnewstv.co.kr/news/MYH20261202210026pEp",
+      "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8728460&ref=A"
     ],
     "최경순|안양시 제2선거구": [
-      "https://www.incheonilbo.com/news/articleView.html?idxno=1338280",
-      "http://www.hansbiz.co.kr/news/articleView.html?idxno=889136",
-      "https://www.sentv.co.kr/article/view/sentv202611300057"
+      "https://www.incheonilbo.com/news/articleView.html?idxno=1338398",
+      "https://www.kmaeil.com/news/articleView.html?idxno=660665",
+      "https://www.incheonilbo.com/news/articleView.html?idxno=1338280"
     ],
     "윤도희|안양시 제3선거구": [
+      "https://www.kmaeil.com/news/articleView.html?idxno=660774",
       "https://www.globalepic.co.kr/view.php?ud=2026111615450749165f69d33b22_29",
-      "https://www.etoday.co.kr/news/view/2646230",
-      "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/11/06/20261106500347?wlog_tag3=naver"
+      "https://www.etoday.co.kr/news/view/2646230"
     ],
     "박준모|안양시 제4선거구": [
+      "https://www.kyeonggi.com/article/20261202580412",
       "https://www.globalepic.co.kr/view.php?ud=2026112516030764295f69d33b22_29",
-      "https://www.pointdaily.co.kr/news/articleView.html?idxno=327250",
-      "http://www.breaknews.com/1253384"
+      "https://www.pointdaily.co.kr/news/articleView.html?idxno=327250"
     ],
     "장민수|안양시 제5선거구": [
       "https://www.etoday.co.kr/news/view/2654204",
@@ -537,23 +496,23 @@
       "http://www.enewstoday.co.kr/news/articleView.html?idxno=2497821"
     ],
     "이채명|안양시 제6선거구": [
-      "https://www.kmaeil.com/news/articleView.html?idxno=660595",
-      "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/01/20261201500026?wlog_tag3=naver",
-      "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/11/30/20261130500222?wlog_tag3=naver"
+      "https://www.lawissue.co.kr/view.php?ud=202612021405367702d94aa4ada6_12",
+      "https://www.kmaeil.com/news/articleView.html?idxno=660616",
+      "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/02/20261202500062?wlog_tag3=naver"
     ],
     "양경석|평택시 제1선거구": [
-      "http://www.inews24.com/view/2032525",
-      "http://www.hansbiz.co.kr/news/articleView.html?idxno=889189",
-      "https://www.jasm.co.kr/news/view/327062/?sc=Naver"
+      "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/02/20261202500221?wlog_tag3=naver",
+      "https://www.kmaeil.com/news/articleView.html?idxno=660674",
+      "https://news.skbroadband.com/news/articleView.html?idxno=244601"
     ],
     "김명숙|평택시 제2선거구": [
-      "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085051",
-      "http://www.hansbiz.co.kr/news/articleView.html?idxno=889189",
-      "https://www.sentv.co.kr/article/view/sentv202612010199"
+      "https://www.gukjenews.com/news/articleView.html?idxno=3769650",
+      "https://www.ccreview.co.kr/news/articleView.html?idxno=364208",
+      "https://www.m-i.kr/news/articleView.html?idxno=2025888"
     ],
     "김경옥|평택시 제3선거구": [
-      "http://www.hansbiz.co.kr/news/articleView.html?idxno=888117",
-      "http://www.inews24.com/view/2031177"
+      "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612020939587860588",
+      "http://www.hansbiz.co.kr/news/articleView.html?idxno=888117"
     ],
     "한규찬|평택시 제4선거구": [
       "https://www.shinailbo.co.kr/news/articleView.html?idxno=5087886",
@@ -565,11 +524,14 @@
       "http://www.bizwnews.com/news/articleView.html?idxno=152138",
       "https://www.onews.tv/news/articleView.html?idxno=291596"
     ],
-    "한승훈|평택시 제6선거구": [],
+    "한승훈|평택시 제6선거구": [
+      "https://www.kmaeil.com/news/articleView.html?idxno=660677",
+      "https://www.sentv.co.kr/article/view/sentv202612020123"
+    ],
     "안광률|시흥시 제1선거구": [
+      "https://news.skbroadband.com/news/articleView.html?idxno=244921",
       "https://www.agrinet.co.kr/news/articleView.html?idxno=409319",
-      "http://www.metroseoul.co.kr/article/20261130500688",
-      "https://www.m-i.kr/news/articleView.html?idxno=2025241"
+      "http://www.metroseoul.co.kr/article/20261130500688"
     ],
     "최동식|시흥시 제2선거구": [
       "https://www.dynews.co.kr/news/articleView.html?idxno=875709",
@@ -577,22 +539,23 @@
       "https://www.kmaeil.com/news/articleView.html?idxno=659662"
     ],
     "김영훈|시흥시 제3선거구": [
-      "https://www.mk.co.kr/article/12223095"
+      "https://www.etoday.co.kr/news/view/2656020",
+      "https://www.newsis.com/view/NISX20261202_0003892705"
     ],
     "김종배|시흥시 제4선거구": [
+      "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562704",
       "https://news.jtbc.co.kr/article/NB12330811?influxDiv=NAVER",
-      "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562500",
-      "https://news.jtbc.co.kr/article/NB12330736?influxDiv=NAVER"
+      "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562500"
     ],
     "이성원|시흥시 제5선거구": [
-      "https://www.pointdaily.co.kr/news/articleView.html?idxno=328170",
-      "https://news.skbroadband.com/news/articleView.html?idxno=244624",
-      "https://www.onews.tv/news/articleView.html?idxno=292856"
+      "https://www.newstnt.com/news/articleView.html?idxno=731790",
+      "https://www.incheonilbo.com/news/articleView.html?idxno=1338397",
+      "https://www.lawissue.co.kr/view.php?ud=202612021404383561d94aa4ada6_12"
     ],
     "박은주|파주시 제1선거구": [
-      "https://www.newstnt.com/news/articleView.html?idxno=731577",
-      "https://www.asiatime.co.kr/article/20261201500147",
-      "https://www.g-enews.com/view.php?ud=2026120109123124078fbfc802b3_1"
+      "https://sjbnews.com/news/news.php?number=894301",
+      "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/02/20261202500249?wlog_tag3=naver",
+      "https://www.kmaeil.com/news/articleView.html?idxno=660775"
     ],
     "손희정|파주시 제2선거구": [
       "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/11/30/20261130500228?wlog_tag3=naver",
@@ -600,9 +563,9 @@
       "http://www.weeklytoday.com/news/articleView.html?idxno=803751"
     ],
     "손성익|파주시 제3선거구": [
+      "https://www.asiatime.co.kr/article/20261202500168",
       "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499485",
-      "https://www.sportsseoul.com/news/read/1653588?ref=naver",
-      "https://www.globalepic.co.kr/view.php?ud=2026120115315988125f69d33b22_29"
+      "https://www.sportsseoul.com/news/read/1653588?ref=naver"
     ],
     "김순현|파주시 제4선거구": [
       "https://www.kyeongin.com/article/1775711",
@@ -624,7 +587,11 @@
       "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/01/20261201500269?wlog_tag3=naver",
       "https://www.lawissue.co.kr/view.php?ud=202612011138527512d94aa4ada6_12"
     ],
-    "김지호|의정부시 제3선거구": [],
+    "김지호|의정부시 제3선거구": [
+      "https://www.newsworker.co.kr/news/articleView.html?idxno=517524",
+      "https://www.gukjenews.com/news/articleView.html?idxno=3770269",
+      "https://daily.hankooki.com/news/articleView.html?idxno=1431445"
+    ],
     "조병진|의정부시 제4선거구": [
       "https://www.kyeonggi.com/article/20261116580636",
       "https://www.kyeonggi.com/article/20261201580311",
@@ -648,11 +615,9 @@
     "김용성|광명시 제4선거구": [
       "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/11/30/20261130500239?wlog_tag3=naver",
       "http://www.joygm.com/news/articleView.html?idxno=215636",
-      "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/11/26/20261126500193?wlog_tag3=naver"
+      "https://www.siminsori.com/news/articleView.html?idxno=402669"
     ],
-    "성복임|군포시 제1선거구": [
-      "https://www.sentv.co.kr/article/view/sentv202611300062"
-    ],
+    "성복임|군포시 제1선거구": [],
     "성기황|군포시 제2선거구": [
       "https://www.obsnews.co.kr/news/articleView.html?idxno=1544877",
       "https://www.nspna.com/news/?mode=view&newsid=837625",
@@ -665,13 +630,12 @@
       "http://www.mediagunpo.co.kr/22154"
     ],
     "최명진|김포시 제1선거구": [
-      "https://www.m-i.kr/news/articleView.html?idxno=2023582",
-      "http://www.hansbiz.co.kr/news/articleView.html?idxno=888117"
+      "https://www.ccdailynews.com/news/articleView.html?idxno=2454492"
     ],
     "채신덕|김포시 제2선거구": [
       "https://www.tournews21.com/news/articleView.html?idxno=149492",
-      "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/11/30/20261130500223?wlog_tag3=naver",
-      "http://www.newstown.co.kr/news/articleView.html?idxno=723768"
+      "https://www.etoday.co.kr/news/view/2656027",
+      "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/11/30/20261130500223?wlog_tag3=naver"
     ],
     "신명순|김포시 제3선거구": [
       "https://www.womennews.co.kr/news/articleView.html?idxno=285149",
@@ -680,13 +644,12 @@
     ],
     "김철환|김포시 제4선거구": [
       "https://www.ccdn.co.kr/news/articleView.html?idxno=1114128",
-      "https://www.ggilbo.com/news/articleView.html?idxno=1196024",
-      "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042213"
+      "https://www.ggilbo.com/news/articleView.html?idxno=1196024"
     ],
     "최보라|광주시 제1선거구": [
-      "https://www.globalepic.co.kr/view.php?ud=2026120116395254925f69d33b22_29",
-      "https://www.sentv.co.kr/article/view/sentv202612010278",
-      "https://www.etnews.com/20261130000283"
+      "https://www.pointdaily.co.kr/news/articleView.html?idxno=328459",
+      "https://www.kmaeil.com/news/articleView.html?idxno=660664",
+      "https://www.globalepic.co.kr/view.php?ud=2026120116395254925f69d33b22_29"
     ],
     "임창휘|광주시 제2선거구": [
       "https://www.siminsori.com/news/articleView.html?idxno=402486",
@@ -694,19 +657,17 @@
       "https://www.globalepic.co.kr/view.php?ud=2026111016410347505f69d33b22_29"
     ],
     "이자형|광주시 제3선거구": [
+      "https://www.kyeonggi.com/article/20261202580437",
       "https://www.kmaeil.com/news/articleView.html?idxno=660574",
-      "https://www.siminsori.com/news/articleView.html?idxno=402643",
-      "https://news-s.kr/view.html?id=L2611271314550a9c"
+      "https://www.siminsori.com/news/articleView.html?idxno=402643"
     ],
     "김미경|광주시 제4선거구": [
-      "https://www.incheonilbo.com/news/articleView.html?idxno=1338287",
-      "https://www.ajunews.com/view/20261201224036413",
-      "https://www.ekn.kr/web/view.php?key=20261201022337399"
+      "https://news.skbroadband.com/news/articleView.html?idxno=244603"
     ],
     "오민용|하남시 제1선거구": [
-      "https://www.etnews.com/20261124000014",
-      "https://www.incheonilbo.com/news/articleView.html?idxno=1337467",
-      "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3041404"
+      "https://www.incheonilbo.com/news/articleView.html?idxno=1338417",
+      "https://www.incheonilbo.com/news/articleView.html?idxno=1338401",
+      "https://www.kmaeil.com/news/articleView.html?idxno=660626"
     ],
     "강성삼|하남시 제2선거구": [
       "https://www.dailian.co.kr/news/view/1720282/?sc=Naver",
@@ -714,9 +675,9 @@
       "https://www.gukjenews.com/news/articleView.html?idxno=3763966"
     ],
     "오지훈|하남시 제3선거구": [
-      "https://www.m-economynews.com/news/article.html?no=73837",
-      "https://www.etnews.com/20261201000073",
-      "https://www.globalepic.co.kr/view.php?ud=2026113017032673445f69d33b22_29"
+      "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499921",
+      "https://www.kmaeil.com/news/articleView.html?idxno=660620",
+      "https://www.m-economynews.com/news/article.html?no=73837"
     ],
     "방미숙|하남시 제4선거구": [
       "https://www.incheonilbo.com/news/articleView.html?idxno=1336405",
@@ -730,14 +691,14 @@
     ],
     "정석원|양주시 제2선거구": [],
     "최수연|양주시 제3선거구": [
-      "https://www.incheonilbo.com/news/articleView.html?idxno=1338336",
-      "https://www.nspna.com/news/?mode=view&newsid=838481",
-      "https://www.sentv.co.kr/article/view/sentv202611300062"
+      "https://www.ekn.kr/web/view.php?key=20261202026357985",
+      "https://www.gamevu.co.kr/news/articleView.html?idxno=62768",
+      "http://www.worktoday.co.kr/news/articleView.html?idxno=93063"
     ],
     "안시현|동두천시 제1선거구": [
-      "https://www.fnnews.com/news/202612011910348919",
-      "http://www.beyondpost.co.kr/view.php?ud=2026120118182234684c878f8fa1_30",
-      "https://www.joongangenews.com/news/articleView.html?idxno=567997"
+      "https://www.obsnews.co.kr/news/articleView.html?idxno=1545774",
+      "https://www.etoday.co.kr/news/view/2656027",
+      "https://www.sidae.com/article/2026120216191859249"
     ],
     "심동용|동두천시 제2선거구": [
       "https://www.kgnews.co.kr/news/article.html?no=920942",
@@ -750,13 +711,11 @@
       "http://www.hansbiz.co.kr/news/articleView.html?idxno=887774"
     ],
     "임창열|구리시 제2선거구": [
+      "https://www.newspim.com/news/view/20261202000737",
       "https://www.getnews.co.kr/news/articleView.html?idxno=888954",
-      "https://www.idaegu.com/news/articleView.html?idxno=667436",
-      "https://www.mk.co.kr/article/12222654"
+      "https://www.idaegu.com/news/articleView.html?idxno=667436"
     ],
-    "김영희|오산시 제1선거구": [
-      "https://www.gukjenews.com/news/articleView.html?idxno=3768819"
-    ],
+    "김영희|오산시 제1선거구": [],
     "전예슬|오산시 제2선거구": [
       "https://www.globalepic.co.kr/view.php?ud=2026112716501691195f69d33b22_29",
       "https://www.newsclaim.co.kr/news/articleView.html?idxno=3084623",
@@ -773,21 +732,21 @@
       "http://www.weeklytoday.com/news/articleView.html?idxno=803654"
     ],
     "김일중|이천시 제1선거구": [
-      "https://www.kmaeil.com/news/articleView.html?idxno=660575",
-      "https://www.discoverynews.kr/news/articleView.html?idxno=1108354",
-      "http://www.enewstoday.co.kr/news/articleView.html?idxno=2498944"
+      "https://www.kmaeil.com/news/articleView.html?idxno=660625",
+      "https://www.discoverynews.kr/news/articleView.html?idxno=1108478",
+      "https://www.kmaeil.com/news/articleView.html?idxno=660575"
     ],
     "김인영|이천시 제2선거구": [],
     "이주현|안성시 제1선거구": [],
     "백승기|안성시 제2선거구": [
+      "https://www.incheonilbo.com/news/articleView.html?idxno=1338410",
       "https://www.gukjenews.com/news/articleView.html?idxno=3769144",
-      "https://www.kmaeil.com/news/articleView.html?idxno=660581",
-      "https://www.onews.tv/news/articleView.html?idxno=292943"
+      "https://www.kmaeil.com/news/articleView.html?idxno=660581"
     ],
     "윤충식|포천시 제1선거구": [
-      "https://www.kmaeil.com/news/articleView.html?idxno=660589",
-      "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/01/20261201500030?wlog_tag3=naver",
-      "http://www.srtimes.kr/news/articleView.html?idxno=219021"
+      "https://www.kmaeil.com/news/articleView.html?idxno=660631",
+      "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/02/20261202500063?wlog_tag3=naver",
+      "https://www.kmaeil.com/news/articleView.html?idxno=660589"
     ],
     "김성남|포천시 제2선거구": [],
     "서광범|여주시 제1선거구": [
@@ -797,8 +756,8 @@
     ],
     "유필선|여주시 제2선거구": [
       "https://www.newstnt.com/news/articleView.html?idxno=731264",
-      "https://www.kgnews.co.kr/news/article.html?no=921617",
-      "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3042381"
+      "https://www.etoday.co.kr/news/view/2656020",
+      "https://www.joongdo.co.kr/web/view.php?key=20261202010000778"
     ],
     "윤순옥|양평군 제1선거구": [
       "http://www.newstown.co.kr/news/articleView.html?idxno=724150",
@@ -806,20 +765,22 @@
       "http://www.newstown.co.kr/news/articleView.html?idxno=723399"
     ],
     "이혜원|양평군 제2선거구": [
+      "https://www.newsworks.co.kr/news/articleView.html?idxno=905311",
       "https://www.m-i.kr/news/articleView.html?idxno=2025762",
-      "http://www.weeklytoday.com/news/articleView.html?idxno=804167",
-      "https://www.gukjenews.com/news/articleView.html?idxno=3768593"
+      "http://www.weeklytoday.com/news/articleView.html?idxno=804167"
     ],
-    "김현석|과천시 선거구": [],
+    "김현석|과천시 선거구": [
+      "https://www.obsnews.co.kr/news/articleView.html?idxno=1545720"
+    ],
     "윤종영|연천군 선거구": [
       "https://www.kmaeil.com/news/articleView.html?idxno=660127",
       "https://www.lawissue.co.kr/view.php?ud=202611261626474252d94aa4ada6_12",
       "http://www.weeklytoday.com/news/articleView.html?idxno=803642"
     ],
     "박영선|가평군 선거구": [
+      "https://www.kmaeil.com/news/articleView.html?idxno=660628",
       "https://www.kmaeil.com/news/articleView.html?idxno=660580",
-      "https://www.kmaeil.com/news/articleView.html?idxno=660325",
-      "https://www.onews.tv/news/articleView.html?idxno=293000"
+      "https://www.kmaeil.com/news/articleView.html?idxno=660325"
     ],
     "서인하|광역비례 1번": [
       "https://www.nocutnews.co.kr/news/6614331?utm_source=naver&utm_medium=article&utm_campaign=20261201053022",
@@ -827,9 +788,9 @@
       "https://www.kyeongin.com/article/1775126"
     ],
     "김현덕|광역비례 2번": [
+      "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/02/20261202500208?wlog_tag3=naver",
       "https://www.kmaeil.com/news/articleView.html?idxno=660385",
-      "https://www.welfarenews.net/news/articleView.html?idxno=213134",
-      "https://www.kmaeil.com/news/articleView.html?idxno=659648"
+      "https://www.welfarenews.net/news/articleView.html?idxno=213134"
     ],
     "서혜진|광역비례 3번": [
       "https://www.globalepic.co.kr/view.php?ud=2026112716501691195f69d33b22_29",
@@ -852,9 +813,9 @@
       "https://www.incheonilbo.com/news/articleView.html?idxno=1337587"
     ],
     "최순자|광역비례 7번": [
-      "https://www.m-i.kr/news/articleView.html?idxno=2024123",
-      "https://www.thereport.co.kr/news/articleView.html?idxno=93763",
-      "https://www.m-i.kr/news/articleView.html?idxno=2023483"
+      "https://www.ibabynews.com/news/articleView.html?idxno=157508",
+      "http://www.srtimes.kr/news/articleView.html?idxno=219233",
+      "https://www.m-i.kr/news/articleView.html?idxno=2024123"
     ],
     "송연섭|광역비례 8번": [
       "https://www.newsworks.co.kr/news/articleView.html?idxno=904646",
@@ -862,9 +823,9 @@
       "https://www.discoverynews.kr/news/articleView.html?idxno=1106713"
     ],
     "이미정|광역비례 9번": [
+      "https://www.etoday.co.kr/news/view/2656027",
       "https://www.joongangenews.com/news/articleView.html?idxno=567763",
-      "https://www.kmaeil.com/news/articleView.html?idxno=660423",
-      "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289955&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news"
+      "https://www.kmaeil.com/news/articleView.html?idxno=660423"
     ],
     "김성기|광역비례 10번": [
       "https://www.akomnews.com/bbs/board.php?bo_table=news&wr_id=69195",
@@ -872,15 +833,15 @@
       "https://www.kado.net/news/articleView.html?idxno=2088436"
     ],
     "장경임|광역비례 11번": [
-      "http://www.inews24.com/view/2031177",
-      "http://www.enewstoday.co.kr/news/articleView.html?idxno=2497821",
-      "http://www.hansbiz.co.kr/news/articleView.html?idxno=887774"
+      "https://www.ekn.kr/web/view.php?key=20261203025088061",
+      "https://www.joongdo.co.kr/web/view.php?key=20261202010000771",
+      "http://www.enewstoday.co.kr/news/articleView.html?idxno=2499676"
     ],
     "이지혜|광역비례 1번": [],
     "오남석|광역비례 2번": [
+      "https://www.etnews.com/20261202000507",
       "https://www.kmaeil.com/news/articleView.html?idxno=660292",
-      "https://www.obsnews.co.kr/news/articleView.html?idxno=1545018",
-      "https://www.kyeonggi.com/article/20261125580567"
+      "https://www.obsnews.co.kr/news/articleView.html?idxno=1545018"
     ],
     "최미금|광역비례 3번": [
       "https://www.kmaeil.com/news/articleView.html?idxno=659296",
@@ -900,23 +861,23 @@
     ],
     "금종례|광역비례 7번": [
       "https://www.kgnews.co.kr/news/article.html?no=921898",
-      "https://www.discoverynews.kr/news/articleView.html?idxno=1108038",
-      "https://www.asiatime.co.kr/article/20261127500052"
+      "https://www.seoul.co.kr/news/publicnews/local_govern/kyungki_do/2026/12/02/20261202500249?wlog_tag3=naver",
+      "https://www.kmaeil.com/news/articleView.html?idxno=660775"
     ],
     "김진후|광역비례 8번": [
-      "https://www.pointdaily.co.kr/news/articleView.html?idxno=327252",
-      "https://www.kmaeil.com/news/articleView.html?idxno=659440",
-      "https://www.m-i.kr/news/articleView.html?idxno=2021653"
+      "https://www.kmaeil.com/news/articleView.html?idxno=660677",
+      "https://www.sentv.co.kr/article/view/sentv202612020123",
+      "https://www.pointdaily.co.kr/news/articleView.html?idxno=327252"
     ],
     "국은주|광역비례 9번": [
+      "https://www.incheonilbo.com/news/articleView.html?idxno=1338396",
       "https://www.obsnews.co.kr/news/articleView.html?idxno=1545631",
-      "http://www.weeklytoday.com/news/articleView.html?idxno=804179",
-      "https://www.m-economynews.com/news/article.html?no=73830"
+      "http://www.weeklytoday.com/news/articleView.html?idxno=804179"
     ],
     "차유미|광역비례 1번": [
+      "https://www.discoverynews.kr/news/articleView.html?idxno=1108612",
       "https://www.k-health.com/news/articleView.html?idxno=102413",
-      "https://www.newsclaim.co.kr/news/articleView.html?idxno=3083472",
-      "https://www.incheonilbo.com/news/articleView.html?idxno=1336573"
+      "https://www.newsclaim.co.kr/news/articleView.html?idxno=3083472"
     ]
   }
 }
